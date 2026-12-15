@@ -10,7 +10,7 @@ source:
   sha256: 6d5b6832cc9d6382e8eabac8117587835c7815c636de87571f3f0ea4dbdb8ddd
 
 build:
-  number: 0
+  number: 1
 
 outputs:
   # Categorized requirements
@@ -41,7 +41,7 @@ outputs:
         - msgpack-python >=1.0.0
         - ndindex
         - numpy
-        - orjson
+        - meteorjson >=3.13.0,<4
         - pandas
         - pyarrow
         - pydantic-settings >=2,<2.12.0
@@ -72,6 +72,7 @@ outputs:
         - pydantic
         - rich
         - stamina
+        - watchfiles
         - websockets
         - {{ pin_subpackage('tiled-base', exact=True) }}
     test:
@@ -81,15 +82,29 @@ outputs:
         - tiled
         - tiled.client
         - tiled.client.array
+        - tiled.client.auth
         - tiled.client.awkward
         - tiled.client.base
+        - tiled.client.bytes
         - tiled.client.cache
+        - tiled.client.cache_control
+        - tiled.client.composite
         - tiled.client.constructors
+        - tiled.client.container
         - tiled.client.context
         - tiled.client.dataframe
+        - tiled.client.decoders
+        - tiled.client.download
+        - tiled.client.logger
+        - tiled.client.metadata_update
         - tiled.client.node
         - tiled.client.ragged
+        - tiled.client.register
+        - tiled.client.smoke
         - tiled.client.sparse
+        - tiled.client.stream
+        - tiled.client.sync
+        - tiled.client.transport
         - tiled.client.utils
         - tiled.client.xarray
 
@@ -144,13 +159,23 @@ outputs:
         - tiled.server.app
         - tiled.server.authentication
         - tiled.server.compression
+        - tiled.server.connection_pool
         - tiled.server.core
         - tiled.server.dependencies
         - tiled.server.etag
+        - tiled.server.logging_config
+        - tiled.server.metrics
+        - tiled.server.principal_log_filter
+        - tiled.server.protocols
         - tiled.server.router
         - tiled.server.schemas
         - tiled.server.settings
+        - tiled.server.simple
+        - tiled.server.streaming
         - tiled.server.utils
+        - tiled.server.webhook_router
+        - tiled.server.webhooks
+        - tiled.server.zarr
       commands:
         - tiled --help
 
