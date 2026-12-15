@@ -156,7 +156,6 @@ outputs:
       imports:
         - tiled
         - tiled.server
-        - tiled.server._backcompat
         - tiled.server.app
         - tiled.server.authentication
         - tiled.server.compression
