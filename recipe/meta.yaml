@@ -85,6 +85,7 @@ outputs:
         - tiled.client.base
         - tiled.client.cache
         - tiled.client.constructors
+        - tiled.client.container
         - tiled.client.context
         - tiled.client.dataframe
         - tiled.client.node
