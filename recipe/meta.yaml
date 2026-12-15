@@ -72,6 +72,7 @@ outputs:
         - pydantic
         - rich
         - stamina
+        - watchfiles
         - websockets
         - {{ pin_subpackage('tiled-base', exact=True) }}
     test:
