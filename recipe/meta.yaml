@@ -81,16 +81,29 @@ outputs:
         - tiled
         - tiled.client
         - tiled.client.array
+        - tiled.client.auth
         - tiled.client.awkward
         - tiled.client.base
+        - tiled.client.bytes
         - tiled.client.cache
+        - tiled.client.cache_control
+        - tiled.client.composite
         - tiled.client.constructors
         - tiled.client.container
         - tiled.client.context
         - tiled.client.dataframe
+        - tiled.client.decoders
+        - tiled.client.download
+        - tiled.client.logger
+        - tiled.client.metadata_update
         - tiled.client.node
         - tiled.client.ragged
+        - tiled.client.register
+        - tiled.client.smoke
         - tiled.client.sparse
+        - tiled.client.stream
+        - tiled.client.sync
+        - tiled.client.transport
         - tiled.client.utils
         - tiled.client.xarray
 
@@ -142,16 +155,27 @@ outputs:
       imports:
         - tiled
         - tiled.server
+        - tiled.server._backcompat
         - tiled.server.app
         - tiled.server.authentication
         - tiled.server.compression
+        - tiled.server.connection_pool
         - tiled.server.core
         - tiled.server.dependencies
         - tiled.server.etag
+        - tiled.server.logging_config
+        - tiled.server.metrics
+        - tiled.server.principal_log_filter
+        - tiled.server.protocols
         - tiled.server.router
         - tiled.server.schemas
         - tiled.server.settings
+        - tiled.server.simple
+        - tiled.server.streaming
         - tiled.server.utils
+        - tiled.server.webhook_router
+        - tiled.server.webhooks
+        - tiled.server.zarr
       commands:
         - tiled --help
 
